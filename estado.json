@@ -8,10 +8,10 @@
   "siguiente": {
     "tipo": "EMISION",
     "inicio": "2027-01-18",
-    "fin": "2027-02-05",
-    "semanas": 3,
+    "fin": "2027-02-12",
+    "semanas": 4,
     "hasta_horizonte": true
   },
   "ultima_lectura": "2026-12-11",
-  "revisado": "2026-12-11 03:37:00-05:00"
+  "revisado": "2026-12-12 03:55:00-05:00"
 }
